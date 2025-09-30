@@ -1,0 +1,7 @@
+-- LocalKick_Message.lua
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+if player then
+    player:Kick("Please download the newest version of External.")
+end
